@@ -63,7 +63,7 @@
                            "revenueMoMPct":  0.6,
                            "revenueYoYPct":  217.2,
                            "revenueYtdYoYPct":  161.5,
-                           "pe":  7.06,
+                           "pe":  7.07,
                            "pb":  1.94,
                            "marketCap100M":  1426.1
                        },
@@ -79,7 +79,7 @@
                            "revenueMoMPct":  2.1,
                            "revenueYoYPct":  30.9,
                            "revenueYtdYoYPct":  30.5,
-                           "pe":  16.34,
+                           "pe":  16.35,
                            "pb":  2.02,
                            "marketCap100M":  529.8
                        },
@@ -95,8 +95,8 @@
                            "revenueMoMPct":  12.8,
                            "revenueYoYPct":  370.3,
                            "revenueYtdYoYPct":  122.7,
-                           "pe":  7.32,
-                           "pb":  2.38,
+                           "pe":  6.98,
+                           "pb":  2.27,
                            "marketCap100M":  92
                        },
                        {
@@ -111,9 +111,25 @@
                            "revenueMoMPct":  0.5,
                            "revenueYoYPct":  3.2,
                            "revenueYtdYoYPct":  28.5,
-                           "pe":  18.01,
-                           "pb":  2.14,
+                           "pe":  17.32,
+                           "pb":  2.05,
                            "marketCap100M":  178
+                       },
+                       {
+                           "code":  "3264",
+                           "name":  "欣銓",
+                           "market":  "上櫃",
+                           "industry":  "半導體業",
+                           "close":  174,
+                           "drawdownPct":  -38.7,
+                           "highDate":  "09/21",
+                           "vsMarketPct":  -24.5,
+                           "revenueMoMPct":  4.6,
+                           "revenueYoYPct":  47.9,
+                           "revenueYtdYoYPct":  36.8,
+                           "pe":  19.38,
+                           "pb":  3.5,
+                           "marketCap100M":  852.9
                        },
                        {
                            "code":  "6933",
@@ -127,8 +143,8 @@
                            "revenueMoMPct":  1.3,
                            "revenueYoYPct":  179,
                            "revenueYtdYoYPct":  76.4,
-                           "pe":  18.71,
-                           "pb":  4.18,
+                           "pe":  18.7,
+                           "pb":  4.17,
                            "marketCap100M":  119
                        },
                        {
@@ -143,8 +159,8 @@
                            "revenueMoMPct":  0.1,
                            "revenueYoYPct":  28.9,
                            "revenueYtdYoYPct":  34.3,
-                           "pe":  17.31,
-                           "pb":  3,
+                           "pe":  15.59,
+                           "pb":  2.7,
                            "marketCap100M":  136.5
                        },
                        {
@@ -175,8 +191,8 @@
                            "revenueMoMPct":  3.9,
                            "revenueYoYPct":  195.3,
                            "revenueYtdYoYPct":  50.5,
-                           "pe":  18.56,
-                           "pb":  3.52,
+                           "pe":  18.6,
+                           "pb":  3.53,
                            "marketCap100M":  63
                        },
                        {
@@ -192,7 +208,7 @@
                            "revenueYoYPct":  257,
                            "revenueYtdYoYPct":  195.4,
                            "pe":  7.6,
-                           "pb":  2.57,
+                           "pb":  2.56,
                            "marketCap100M":  5570.2
                        },
                        {
@@ -208,7 +224,7 @@
                            "revenueYoYPct":  60.6,
                            "revenueYtdYoYPct":  29.3,
                            "pe":  14.69,
-                           "pb":  2.47,
+                           "pb":  2.48,
                            "marketCap100M":  252.9
                        },
                        {
@@ -224,7 +240,7 @@
                            "revenueYoYPct":  78.2,
                            "revenueYtdYoYPct":  25.4,
                            "pe":  13.46,
-                           "pb":  2.01,
+                           "pb":  2.02,
                            "marketCap100M":  193.9
                        },
                        {
@@ -240,7 +256,7 @@
                            "revenueYoYPct":  33.1,
                            "revenueYtdYoYPct":  17.8,
                            "pe":  8.86,
-                           "pb":  1.1,
+                           "pb":  1.09,
                            "marketCap100M":  172.9
                        },
                        {
@@ -255,7 +271,7 @@
                            "revenueMoMPct":  8.8,
                            "revenueYoYPct":  48.2,
                            "revenueYtdYoYPct":  32,
-                           "pe":  13.85,
+                           "pe":  13.84,
                            "pb":  1.83,
                            "marketCap100M":  340.8
                        },
@@ -335,8 +351,8 @@
                            "revenueMoMPct":  8.5,
                            "revenueYoYPct":  282.3,
                            "revenueYtdYoYPct":  222.7,
-                           "pe":  2.59,
-                           "pb":  1.91,
+                           "pe":  2.54,
+                           "pb":  1.88,
                            "marketCap100M":  985.6
                        },
                        {
@@ -383,7 +399,7 @@
                            "revenueMoMPct":  0.4,
                            "revenueYoYPct":  33.4,
                            "revenueYtdYoYPct":  18.9,
-                           "pe":  7.1,
+                           "pe":  7.11,
                            "pb":  0.75,
                            "marketCap100M":  167.2
                        },
@@ -400,7 +416,7 @@
                            "revenueYoYPct":  94.2,
                            "revenueYtdYoYPct":  57,
                            "pe":  10.69,
-                           "pb":  1.85,
+                           "pb":  1.86,
                            "marketCap100M":  2496.4
                        },
                        {
@@ -415,7 +431,7 @@
                            "revenueMoMPct":  2.6,
                            "revenueYoYPct":  25.2,
                            "revenueYtdYoYPct":  29.8,
-                           "pe":  18.51,
+                           "pe":  18.52,
                            "pb":  2.78,
                            "marketCap100M":  1647.3
                        },
@@ -432,7 +448,7 @@
                            "revenueYoYPct":  43.2,
                            "revenueYtdYoYPct":  17.7,
                            "pe":  17.49,
-                           "pb":  2.19,
+                           "pb":  2.2,
                            "marketCap100M":  71.7
                        },
                        {
@@ -447,7 +463,7 @@
                            "revenueMoMPct":  6.3,
                            "revenueYoYPct":  61.2,
                            "revenueYtdYoYPct":  28.6,
-                           "pe":  13.93,
+                           "pe":  13.94,
                            "pb":  3.58,
                            "marketCap100M":  849.8
                        },
@@ -463,7 +479,7 @@
                            "revenueMoMPct":  6.7,
                            "revenueYoYPct":  71.9,
                            "revenueYtdYoYPct":  33,
-                           "pe":  16.25,
+                           "pe":  16.24,
                            "pb":  4.98,
                            "marketCap100M":  529.1
                        },
@@ -479,8 +495,8 @@
                            "revenueMoMPct":  128.5,
                            "revenueYoYPct":  86.2,
                            "revenueYtdYoYPct":  -11,
-                           "pe":  15.56,
-                           "pb":  1.32,
+                           "pe":  14.94,
+                           "pb":  1.27,
                            "marketCap100M":  98.9
                        },
                        {
@@ -495,8 +511,8 @@
                            "revenueMoMPct":  34.5,
                            "revenueYoYPct":  107.2,
                            "revenueYtdYoYPct":  60.8,
-                           "pe":  7.3,
-                           "pb":  2.21,
+                           "pe":  7.41,
+                           "pb":  2.25,
                            "marketCap100M":  78.4
                        },
                        {
@@ -512,7 +528,7 @@
                            "revenueYoYPct":  18.5,
                            "revenueYtdYoYPct":  4.7,
                            "pe":  6.1,
-                           "pb":  0.64,
+                           "pb":  0.63,
                            "marketCap100M":  1313.9
                        },
                        {
@@ -544,7 +560,7 @@
                            "revenueYoYPct":  4.9,
                            "revenueYtdYoYPct":  6.9,
                            "pe":  19.27,
-                           "pb":  2.41,
+                           "pb":  2.42,
                            "marketCap100M":  459.2
                        },
                        {
@@ -575,8 +591,8 @@
                            "revenueMoMPct":  30.8,
                            "revenueYoYPct":  21.3,
                            "revenueYtdYoYPct":  -2,
-                           "pe":  6.52,
-                           "pb":  1.29,
+                           "pe":  6.46,
+                           "pb":  1.28,
                            "marketCap100M":  55
                        },
                        {
@@ -591,7 +607,7 @@
                            "revenueMoMPct":  10.8,
                            "revenueYoYPct":  -56.1,
                            "revenueYtdYoYPct":  29.9,
-                           "pe":  11.27,
+                           "pe":  11.26,
                            "pb":  1.24,
                            "marketCap100M":  8401
                        },
@@ -623,7 +639,7 @@
                            "revenueMoMPct":  11.9,
                            "revenueYoYPct":  4.4,
                            "revenueYtdYoYPct":  -2.4,
-                           "pe":  13.28,
+                           "pe":  13.29,
                            "pb":  2.22,
                            "marketCap100M":  547.1
                        },
